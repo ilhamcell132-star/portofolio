@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilham Khoerul Azmi — Fullstack Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Navigasi Utama">
+        <a href="#hero" class="brand">
+          <span class="brand-dot"></span>Ilham.dev
+        </a>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about"><i class="fa-solid fa-user"></i> <span>Tentang</span></a></li>
+          <li><a href="#skills"><i class="fa-solid fa-layer-group"></i> <span>Keahlian</span></a></li>
+          <li><a href="#projects"><i class="fa-solid fa-folder-open"></i> <span>Project</span></a></li>
+          <li><a href="#contact"><i class="fa-solid fa-envelope"></i> <span>Kontak</span></a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Ganti tema" title="Ganti tema">
+            <i id="theme-icon" class="fa-solid fa-moon"></i>
+          </button>
+          <button id="mobile-toggle" class="mobile-toggle" type="button" aria-label="Buka menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Bento -->
+    <section id="hero" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-card hero-main">
+            <span class="status-badge">
+              <span class="pulse-dot"></span> EKSIS 2026 &bull; Sistem Informasi
+            </span>
+            <h1>Membangun web yang <span class="gradient-text">cepat, bersih,</span> &amp; terhubung cloud.</h1>
+            <p class="hero-desc">
+              Halo, saya <strong>Ilham Khoerul Azmi</strong> — Junior Fullstack Developer yang fokus pada antarmuka modern, integrasi database real-time Supabase, dan alur kerja web yang rapi.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                Lihat Project <i class="fa-solid fa-arrow-down"></i>
+              </a>
+              <a href="#contact" class="btn btn-ghost">Kirim Pesan</a>
+            </div>
+            <div class="hero-socials">
+              <a href="https://wa.me/6285703650308" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+              <a href="https://www.instagram.com/ilhamletsdoit?avpt=MTU0cHVqMHZzeDFudg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://github.com/ilhamcell132-star" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+
+          <div class="hero-side">
+            <div class="hero-card avatar-card">
+              <img src="assets/img/fotoProfil_ilham.jpeg" alt="Foto Profil Ilham" class="portrait-img" loading="eager">
+              <div class="avatar-meta">
+                <strong>Ilham Khoerul Azmi</strong>
+                <span>Junior Fullstack Developer</span>
+              </div>
+            </div>
+            <div class="mini-stats">
+              <div class="hero-card stat-card">
+                <span class="stat-num">3+</span>
+                <span class="stat-label">Project Pilihan</span>
+              </div>
+              <div class="hero-card stat-card">
+                <span class="stat-num">2026</span>
+                <span class="stat-label">Program EKSIS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang (Bento 3 kolom) -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Profil</span>
+          <h2>Tentang Saya</h2>
+        </div>
+
+        <div class="bento-3">
+          <div class="bento-card bento-span-2">
+            <h3>Titik Temu Bisnis &amp; Kode</h3>
+            <p>
+              Saya adalah mahasiswa Program Studi Sistem Informasi. Minat saya berakar pada bagaimana proses bisnis yang rumit bisa diterjemahkan menjadi aplikasi web yang ringan, jelas, dan mudah dipakai.
+            </p>
+            <p style="margin-bottom:0;">
+              Melalui program EKSIS 2026, saya membangun portofolio secara end-to-end: HTML5 semantik, CSS modern responsif, JavaScript interaktif, database cloud Supabase (PostgreSQL), dan deployment ke Vercel.
+            </p>
+          </div>
+          <div class="bento-card info-stack">
+            <div class="info-item">
+              <span>Program Studi</span>
+              <strong>Sistem Informasi</strong>
+            </div>
+            <div class="info-item">
+              <span>Fokus Utama</span>
+              <strong>Fullstack &amp; Cloud DB</strong>
+            </div>
+            <div class="info-item">
+              <span>Status</span>
+              <strong>Program EKSIS 2026</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Stack</span>
+          <h2>Keahlian &amp; Perkakas</h2>
+        </div>
+
+        <div class="bento-3">
+          <article class="bento-card skill-card">
+            <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Frontend</h3>
+            <p>HTML5 Semantik, CSS3 Modern, Flexbox/Grid, Responsive Design, dan Vanilla JavaScript (DOM &amp; Web Storage).</p>
+          </article>
+          <article class="bento-card skill-card">
+            <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+            <h3>Cloud Backend &amp; DB</h3>
+            <p>Supabase (PostgreSQL Cloud, Row Level Security, Realtime Subscriptions &amp; REST API).</p>
+          </article>
+          <article class="bento-card skill-card">
+            <div class="skill-icon"><i class="fa-solid fa-rocket"></i></div>
+            <h3>Workflow &amp; CI/CD</h3>
+            <p>Git, GitHub, Vercel Deployment, serta AI-Assisted Prompting &amp; Code Review.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project dengan Filter -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head row-between">
+          <div>
+            <span class="eyebrow">Karya</span>
+            <h2>Project Pilihan</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter project">
+            <button type="button" class="filter-btn active" data-filter="all">Semua</button>
+            <button type="button" class="filter-btn" data-filter="fullstack">Fullstack</button>
+            <button type="button" class="filter-btn" data-filter="db">Cloud DB</button>
+            <button type="button" class="filter-btn" data-filter="frontend">Frontend</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="bento-card project-card" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-type">Project EKSIS</span>
+              <i class="fa-solid fa-arrow-up-right-from-square project-arrow"></i>
+            </div>
+            <h3>Portofolio Pribadi Modern Fullstack</h3>
+            <p>Website portofolio dengan dark mode persisten, formulir kontak terhubung ke Supabase secara asinkron, dan deploy otomatis via Vercel.</p>
+            <div class="tag-row">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Supabase</span>
+              <span class="tech-tag">Vercel</span>
+            </div>
+          </article>
+
+          <article class="bento-card project-card" data-category="db">
+            <div class="project-top">
+              <span class="project-type">Konsep Sistem</span>
+              <i class="fa-solid fa-arrow-up-right-from-square project-arrow"></i>
+            </div>
+            <h3>Sistem Inventaris Lab Komputer</h3>
+            <p>Desain alur pencatatan aset perangkat keras laboratorium kampus, pengelompokan kondisi perangkat, dan jadwal pemeliharaan berkala.</p>
+            <div class="tag-row">
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">Supabase</span>
+              <span class="tech-tag">Relasional</span>
+            </div>
+          </article>
+
+          <article class="bento-card project-card" data-category="frontend">
+            <div class="project-top">
+              <span class="project-type">Eksplorasi Frontend</span>
+              <i class="fa-solid fa-arrow-up-right-from-square project-arrow"></i>
+            </div>
+            <h3>Kalkulator Perencanaan Studi</h3>
+            <p>Alat bantu interaktif berbasis JavaScript untuk memperkirakan alokasi anggaran semester, pembelian referensi buku, dan biaya operasional.</p>
+            <div class="tag-row">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">CSS Grid</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak & 3 Pesan Terbaru -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Hubungi</span>
+          <h2>Kontak &amp; Buku Tamu</h2>
+        </div>
+
+        <div id="contact-alert" class="alert" style="display: none;" role="alert">
+          <span id="contact-alert-text"></span>
+          <button id="close-alert" class="alert-close" type="button" aria-label="Tutup">&times;</button>
+        </div>
+
+        <div class="contact-grid">
+          <form id="contact-form" class="bento-card" novalidate>
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" placeholder="Contoh: Budi Santoso" required maxlength="100">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" name="email" placeholder="nama@domain.com" required maxlength="100">
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label for="message">Isi Pesan</label>
+                <span id="char-count" class="char-count">0 / 1000</span>
+              </div>
+              <textarea id="message" name="message" placeholder="Tuliskan pesan atau tanggapan kamu..." rows="4" required maxlength="1000"></textarea>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn btn-primary" style="width:100%;">
+              <i class="fa-solid fa-paper-plane"></i> Kirim Pesan
+            </button>
+          </form>
+
+          <div id="guestbook" class="bento-card">
+            <div class="guestbook-head">
+              <div>
+                <h3>Pesan Terbaru</h3>
+                <p class="guestbook-sub">3 pesan terbaru dari Supabase Cloud. Email disamarkan.</p>
+              </div>
+              <button type="button" id="refresh-messages" class="icon-btn" title="Muat ulang pesan" aria-label="Muat ulang pesan">
+                <i class="fa-solid fa-rotate-right"></i>
+              </button>
+            </div>
+
+            <div class="message-list" id="message-list">
+              <p class="muted-italic">Memuat pesan...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div><strong>Ilham Khoerul Azmi</strong> &bull; Project EKSIS 2026</div>
+      <div class="footer-links">
+        <a href="https://wa.me/6285703650308" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/ilhamletsdoit?avpt=MTU0cHVqMHZzeDFudg==" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://github.com/ilhamcell132-star" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#hero" class="back-top">Kembali ke Atas &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
